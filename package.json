@@ -1,0 +1,13 @@
+{
+  "name": "ctx-budget",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan context windows by allocating token budgets per section.",
+  "author": "Camille Perrin",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
